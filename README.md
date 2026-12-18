@@ -49,7 +49,9 @@ The improvement was implemented entirely using HTML and CSS, without introducing
 
 Clone the repository:
 
-`git clone https://github.com/Krigro/html-css-kristine.git`
+```bash
+git clone https://github.com/Krigro/html-css-kristine.git
+```
 
 ### Running
 
@@ -59,9 +61,10 @@ Open the project folder in Visual Studio Code and launch `index.html` using Live
 
 - [Live Website](https://krigro.github.io/html-css-kristine/index.html)
 
-## Contact
+## Author
 
-Kristine Grøtte – Frontend Development Student at Noroff
+**Kristine Grøtte** 
+Frontend Development Student at Noroff
 
 - [GitHub](https://github.com/Krigro)
 - [LinkedIn](https://www.linkedin.com/in/kristine-gr%C3%B8tte-210834456/)
