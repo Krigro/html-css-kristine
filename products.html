@@ -11,31 +11,60 @@
 <body>
 
   <!-- header -->
-  <header class="header-top">
+<header class="header-top">
     <div class="search">
-      <input type="text" placeholder="Search products....."><button aria-label="search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <input type="text" placeholder="Search products.....">
+        <button aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
     </div>
-    <div class="logo">
-      <a href="./index.html"><img src="RainyDays_Logo.png" alt="RainyDays logo"></a>
-    </div>
-    <div class="user-actions">
-      <a href="#" class="login">Log in</a>
-    <a href="#" class="login"><i class="fa-solid fa-user"></i></a>
-    <a href="#" class="login"><i class="fa-solid fa-cart-shopping"></i></a>
-      <i class="fa-solid fa-bars hamburger"></i>
-    </div>
-  </header>
 
-  <!-- Navigation -->
-  <nav class="main-nav">
-    <a href="#"><strong>Men’s</strong></a>
-    <a href="#"><strong>Women’s</strong></a>
+    <div class="logo">
+        <a href="./index.html">
+            <img src="RainyDays_Logo.png" alt="RainyDays logo">
+        </a>
+    </div>
+
+    <div class="user-actions">
+        <a href="#" class="login">Log in</a>
+        <a href="#" class="login">
+            <i class="fa-solid fa-user"></i>
+        </a>
+        <a href="#" class="login">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+
+        <!-- mobile menu -->
+        <details class="mobile-menu">
+            <summary class="hamburger" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </summary>
+
+            <nav class="mobile-nav" aria-label="Mobile navigation">
+                <a href="./products.html">All Products</a>
+                <a href="./products.html">Men’s</a>
+                <a href="./products.html">Women’s</a>
+                <a href="#">Kids</a>
+                <a href="#">Accessories</a>
+                <a href="#">Guide</a>
+                <a href="#">Our hiking club</a>
+                <a href="#" class="outlet">OUTLET</a>
+            </nav>
+        </details>
+    </div>
+</header>
+
+<!-- main navigation -->
+<nav class="main-nav" aria-label="Main navigation">
+    <a href="./products.html"><strong>All Products</strong></a>
+    <a href="./products.html"><strong>Men’s</strong></a>
+    <a href="./products.html"><strong>Women’s</strong></a>
     <a href="#"><strong>Kids</strong></a>
     <a href="#"><strong>Accessories</strong></a>
     <a href="#"><strong>Guide</strong></a>
     <a href="#"><strong>Our hiking club</strong></a>
     <a href="#" class="outlet"><strong>OUTLET</strong></a>
-  </nav>
+</nav>
 
 <!-- main -->
  <main>

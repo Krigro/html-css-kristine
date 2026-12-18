@@ -12,99 +12,174 @@ main {
 
 
 /* Header */
+
 .header-top {
-display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 20px;
-  flex-wrap: wrap;
-  max-width: 1200px;
-  margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+    padding: 15px 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 .search {
-   flex: 1;
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  position: relative;
-  min-width: 400px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    max-width: 250px;
+    min-width: 0;
 }
 
 .search input {
-  width: 100%;
-  max-width: 250px;
-  padding: 6px 35px 6px 10px;
-  border-radius: 20px;
-  border: 1px solid #ccc;
-  font-size: 14px;
+    width: 100%;
+    min-width: 0;
+    padding: 6px 35px 6px 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    font-size: 14px;
 }
+
 .search button {
-  background: none;
-  border: none;
-  cursor: pointer;
-  position: absolute;
-  top: 50%;
-  right: 160px;
-  transform: translateY(-50%);
-  font-size: 16px;
-  color: #666;
-}
-.login {color: #000;}
-
-.logo { 
-    flex: 0 0 auto;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.logo img { 
-  height: 100px;
-  max-width: 100%;
-  
-}
-.tagline { 
-  font-size: 15px; 
-  color: #666; 
-}
-.user-actions { 
-   flex: 1;
-  display: flex;
-  align-items: center;
-justify-content: flex-end;
-  gap: 10px;
-  min-width: 400px;
- }
-
-
- 
-/* Nav */
-.main-nav {
-  display: none;
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: center;
-  background: #fff;
-  border-top: 1px solid #ddd;
-  border-bottom: 1px solid #ddd;
-  padding: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #666;
 }
 
-@media (min-width: 768px) {
-  .main-nav {
+.login {
+    color: #000;
+    white-space: nowrap;
+}
+
+.logo {
     display: flex;
-  }
-  .hamburger {
-    display: none;
-  }
+    justify-content: center;
+    align-items: center;
 }
+
+.logo img {
+    display: block;
+    height: 100px;
+    width: auto;
+}
+
+.tagline {
+    font-size: 15px;
+    color: #666;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    min-width: 0;
+}
+
+.user-actions label {
+    cursor: pointer;
+}
+
+
+/* Main Navigation */
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    background: #fff;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+}
+
 .main-nav a {
-  padding: 15px 20px;
-  text-decoration: none;
-  color: #000;
-  font-size: 20px;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
 }
-.main-nav a.outlet { color: rgb(224, 163, 50); font-weight: bold; font-size: 20px; }
+
+.main-nav a.outlet {
+    color: rgb(224, 163, 50);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+/* Mobile Navigation */
+
+.mobile-menu {
+    display: none;
+    position: relative;
+}
+
+.mobile-menu .hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    font-size: 24px;
+    cursor: pointer;
+    list-style: none;
+    border: none;
+    background: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.mobile-nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 240px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 5;
+}
+
+.mobile-nav a {
+    display: block;
+    padding: 12px 20px;
+    color: #000;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+}
+
+.mobile-nav a:last-child {
+    border-bottom: none;
+}
+
+.mobile-nav a:hover {
+    background-color: #f3f3f3;
+}
+
+.mobile-nav a.outlet {
+    color: rgb(224, 163, 50);
+}
+
+.mobile-menu summary:focus-visible,
+.mobile-nav a:focus-visible {
+    outline: 2px solid #003d3d;
+    outline-offset: -2px;
+}
 
 /* back to jackets */
 .back-link {
@@ -122,29 +197,36 @@ justify-content: flex-end;
 /* products */
 
 .product-page {
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 20px;
-
 }
 
 .product-detail {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 40px;
-  margin-bottom: 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.product-image {
+    flex: 1;
+    min-width: 0;
 }
 
 .product-image img {
-  max-width: 500px;
-  width: 100%;
-  height: 500px;
-  object-fit: contain;
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto;
 }
 
 .product-info {
-  flex: 1;
-  min-width: 300px;
+    flex: 1;
+    min-width: 0;
 }
 
 .product-info h1 {
@@ -374,4 +456,64 @@ footer {
 }
 .cart-toggle:checked ~ .cart-panel {
   right: 0;
+}
+
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .header-top {
+        grid-template-columns: auto 1fr;
+        gap: 15px;
+    }
+
+    .logo {
+        grid-column: 1;
+        grid-row: 1;
+        justify-content: flex-start;
+    }
+
+    .logo img {
+        height: 65px;
+        width: auto;
+    }
+
+    .user-actions {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .search {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        max-width: 100%;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+    }
+
+    /* Product details */
+
+    .product-page {
+        padding: 20px;
+    }
+
+    .product-detail {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .product-image {
+        width: 100%;
+    }
+
+    .product-info {
+        width: 100%;
+    }
 }
